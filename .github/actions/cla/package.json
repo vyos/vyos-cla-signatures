@@ -14,5 +14,8 @@
   },
   "devDependencies": {
     "@vercel/ncc": "^0.44.1"
+  },
+  "overrides": {
+    "undici": "^6.29.1"
   }
 }
